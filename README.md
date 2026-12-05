@@ -86,7 +86,7 @@ I enjoy working with containerization, cloud platforms, CI/CD automation, and in
 
 - LinkedIn: https://www.linkedin.com/in/kedarnath-chimman/
 - Email: chimmankedarnath1805@gmail.com
-- GitHub: [GitHub Profile](https://github.com/YOUR_GITHUB_USERNAME)
+- GitHub: https://github.com/kedarchimman
 
 ---
 
